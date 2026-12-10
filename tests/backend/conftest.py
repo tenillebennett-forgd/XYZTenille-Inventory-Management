@@ -17,8 +17,12 @@ from main import app
 @pytest.fixture
 def client():
     """Create a test client for the FastAPI application."""
+    # Restock orders live in shared module state; clear so tests stay independent
+    from mock_data import restock_orders
+    restock_orders.clear()
     with TestClient(app) as test_client:
         yield test_client
+    restock_orders.clear()
 
 
 @pytest.fixture
