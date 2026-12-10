@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -309,6 +310,53 @@ export default {
     english: 'English',
     japanese: 'Japanese',
     selectLanguage: 'Select Language'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan purchases from forecasted demand within a budget',
+    budget: 'Restocking Budget',
+    plannedSpend: 'Planned Spend',
+    remaining: 'Remaining',
+    items: 'Items',
+    recommendedItems: 'Recommended Items',
+    supplier: 'Supplier',
+    leadTime: 'Lead Time',
+    days: '{count} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    success: 'Order {orderNumber} placed. Lead time: {leadTime} days. Expected delivery: {delivery}.',
+    error: 'Failed to place the order. Please try again.',
+    loadError: 'Failed to load restocking data',
+    empty: 'No items fit within the current budget. Increase the budget to see recommendations.',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      supplier: 'Supplier',
+      trend: 'Trend',
+      growth: 'Growth',
+      quantity: 'Qty',
+      unitCost: 'Unit Cost',
+      lineCost: 'Line Cost',
+      leadTime: 'Lead Time'
+    }
+  },
+
+  // Submitted restocking orders (shown on the Orders page)
+  restockingOrders: {
+    title: 'Submitted Orders',
+    empty: 'No restocking orders have been submitted yet.',
+    loadError: 'Failed to load submitted orders',
+    table: {
+      orderNumber: 'Order Number',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      orderDate: 'Order Date',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status'
+    }
   },
 
   // Common
